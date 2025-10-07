@@ -1,0 +1,53 @@
+<!DOCTYPE html>   
+<html lang="en">
+     <head>
+       
+    <meta charset="utf-8" />
+       
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+       
+    <title>Persona Chatbot</title>
+       
+    <link rel="stylesheet" href="style.css" />
+       </head
+  >   
+  <body>
+       
+    <div class="app">
+         
+      <header>
+           
+        <h1>Persona Chatbot</h1>
+           
+        <div class="settings">
+             
+          <select id="persona">
+               
+            <option value="leader">ModiJi</option>
+               </select
+          >   
+          <input id="apiKey" type="password" placeholder="OpenAI API Key" />   
+          <button id="saveKey">Save Key</button>   
+        </div>
+           
+      </header>
+         
+      <main id="chat" aria-live="polite"></main>
+         
+      <form id="composer">
+           
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Type a message..."
+          autocomplete="off"
+          required
+        />    <button type="submit">Send</button>   
+      </form>
+         
+    </div>
+       
+    <script src="app.js"></script>
+       
+  </body>
+</html>
